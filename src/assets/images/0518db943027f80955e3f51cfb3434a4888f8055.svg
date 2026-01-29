@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Button" filter="url(#filter0_d_2162_1980)">
+<path d="M20 34C20 20.7452 30.7452 10 44 10H80V46C80 59.2548 69.2548 70 56 70H20V34Z" fill="var(--fill-0, white)" fill-opacity="0.9" shape-rendering="crispEdges"/>
+<path id="Arrow" d="M65.1924 41.8701L56.707 50.3555L56 49.6484L64.4854 41.1631L65.1924 41.8701ZM62 41H35V40H62V41ZM65.0439 38.4854L64.3369 39.1924L55.8516 30.707L56.5586 30L65.0439 38.4854Z" fill="var(--fill-0, #1E1E1E)"/>
+</g>
+<defs>
+<filter id="filter0_d_2162_1980" x="0" y="0" width="100" height="100" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2162_1980"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2162_1980" result="shape"/>
+</filter>
+</defs>
+</svg>
